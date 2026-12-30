@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Koketso Senne — software development, applied AI, business building and creative work.">
+  <meta name="theme-color" content="#111713">
+  <title>Koketso Senne | Professional Profile</title>
+  <style>
+    :root{--bg:#f5f6f2;--ink:#18221b;--muted:#69746b;--dark:#111713;--line:#e0e5de;--accent:#b9ef78;--max:1080px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-size:15px;font-weight:800;letter-spacing:-.4px}.brand span{color:#789d55}.nav{display:flex;gap:28px;align-items:center;font-size:12px;color:#59645b}.nav a:hover{color:#111713}
+    .nav .contact{background:var(--dark);color:white;padding:10px 15px;border-radius:4px}
+    .hero{padding:105px 0 90px;display:grid;grid-template-columns:1.2fr .8fr;gap:75px;align-items:center}
+    .kicker{font-size:10px;text-transform:uppercase;letter-spacing:2px;font-weight:800;color:#668b45;display:flex;gap:10px;align-items:center}.kicker:before{content:"";width:22px;height:1px;background:#7da653}
+    h1{font-size:clamp(48px,7vw,82px);letter-spacing:-5px;line-height:.99;margin:22px 0 25px;font-weight:760}h1 span{color:#789d55}
+    .intro{font-size:17px;color:var(--muted);max-width:600px;line-height:1.8;margin:0 0 28px}
+    .links{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.btn{display:inline-flex;background:var(--dark);color:white;padding:13px 18px;border-radius:4px;font-size:12px;font-weight:700}.quiet{font-size:12px;font-weight:700;padding:12px 8px}
+    .profile-card{background:#e8eee3;border-radius:7px;padding:28px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+    .profile-card:before{content:"";position:absolute;width:300px;height:300px;border:1px solid #d0ddc8;border-radius:50%;right:-110px;top:-95px}.profile-card:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #d0ddc8;border-radius:50%;right:-70px;top:-55px}
+    .card-label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#72816e;position:relative;z-index:1}.monogram{font-size:clamp(92px,13vw,145px);font-weight:800;letter-spacing:-12px;line-height:1;color:#26372a;position:relative;z-index:1}.card-bottom{position:relative;z-index:1;border-top:1px solid #d1dccb;padding-top:17px;display:flex;justify-content:space-between;gap:15px;color:#5f6d60;font-size:11px}
+    .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}.stripinner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#59665c;font-size:11px;font-weight:650}
+    section{padding:88px 0}.heading{max-width:650px;margin-bottom:38px}.heading h2{font-size:clamp(33px,4vw,48px);line-height:1.1;letter-spacing:-2.3px;margin:13px 0}.heading p{color:var(--muted);font-size:14px;margin:0}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:75px}.aboutcopy p{font-size:15px;color:var(--muted);margin:0 0 17px}.principles{border-top:1px solid var(--line)}.principle{display:grid;grid-template-columns:75px 1fr;gap:15px;padding:18px 0;border-bottom:1px solid var(--line)}.principle span{font-size:10px;letter-spacing:1px;color:#789d55;font-weight:800}.principle strong{font-size:14px}
+    .focusgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.focus{background:white;border:1px solid var(--line);border-radius:5px;padding:25px;min-height:190px}.focus small{color:#789d55;font-size:10px;font-weight:800;letter-spacing:1.3px}.focus h3{font-size:19px;letter-spacing:-.5px;margin:20px 0 8px}.focus p{font-size:13px;color:var(--muted);margin:0}
+    .experience{background:var(--dark);color:white}.experience .heading p{color:#aeb8af}.timeline{border-top:1px solid #3a453d}.item{display:grid;grid-template-columns:180px 1fr;gap:35px;padding:23px 0;border-bottom:1px solid #3a453d}.date{font-size:11px;color:var(--accent);font-weight:750;letter-spacing:.5px}.item h3{font-size:17px;margin:0 0 4px}.item p{font-size:13px;color:#aeb8af;margin:0;max-width:680px}
+    .education{display:grid;grid-template-columns:1fr 1fr;gap:50px}.edu-card{border:1px solid var(--line);padding:25px;border-radius:5px;background:#fff}.edu-card h3{font-size:18px;margin:0 0 5px}.edu-card p{font-size:13px;color:var(--muted);margin:0}.taglist{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tag{font-size:10px;background:#eaf0e5;padding:6px 9px;border-radius:3px;color:#50634c}
+    .creative{background:#e9eee5}.creativeinner{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.creative h2{font-size:clamp(32px,4vw,45px);line-height:1.1;letter-spacing:-2px;margin:13px 0}.creative p{color:#5e6c60;font-size:14px}.creative-note{border-left:2px solid #89ad63;padding:8px 0 8px 22px;font-size:16px;font-weight:650;line-height:1.55}
+    .contact{padding:0 0 85px}.contactbox{background:var(--accent);padding:48px 52px;border-radius:6px;display:flex;justify-content:space-between;align-items:center;gap:25px}.contactbox h2{font-size:clamp(30px,4vw,42px);line-height:1.1;letter-spacing:-2px;margin:0 0 8px}.contactbox p{font-size:13px;color:#48583e;margin:0}.contactbox .btn{white-space:nowrap}
+    footer{background:var(--dark);color:#aeb8af;padding:25px 0;font-size:10px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:white;font-size:13px}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;gap:35px;padding:70px 0}.profile-card{min-height:290px}.about,.education,.creativeinner{grid-template-columns:1fr;gap:32px}.item{grid-template-columns:1fr;gap:7px}.contactbox{align-items:flex-start;flex-direction:column}.focusgrid{grid-template-columns:1fr}}
+    @media(max-width:540px){.wrap{width:calc(100% - 34px)}header{height:70px}.nav{gap:12px}.nav a:not(.contact){display:none}.nav .contact{padding:9px 11px;font-size:11px}h1{letter-spacing:-3px}section{padding:68px 0}.hero{padding:58px 0}.profile-card{padding:22px}.monogram{letter-spacing:-8px}.contactbox{padding:34px 26px}}
+  </style>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#">KOKETSO SENNE<span>.</span></a>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#about">About</a><a href="#focus">Focus</a><a href="#experience">Experience</a><a href="#education">Education</a>
+    <a class="contact" href="#contact">Get in touch ↗</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <div class="kicker">Professional profile · South Africa</div>
+      <h1>Curious by nature.<br><span>Practical by design.</span></h1>
+      <p class="intro">I'm Koketso Senne — an IT graduate interested in software development, applied AI and building useful solutions. I bring a people-first approach shaped by customer-facing work, business curiosity and creative practice.</p>
+      <div class="links">
+        <a class="btn" href="#focus">Explore my work & interests ↘</a>
+        <a class="quiet" href="#contact">Connect with me</a>
+      </div>
+    </div>
+    <aside class="profile-card" aria-label="Koketso Senne profile card">
+      <div class="card-label">Technology · Business · Creativity</div>
+      <div class="monogram">KS.</div>
+      <div class="card-bottom"><span>Independent thinker<br>Continuous learner</span><span>Based in<br>South Africa</span></div>
+    </aside>
+  </div>
+
+  <div class="strip"><div class="wrap stripinner"><span>SOFTWARE DEVELOPMENT</span><span>APPLIED AI & AUTOMATION</span><span>BUSINESS BUILDING</span><span>CUSTOMER EXPERIENCE</span><span>CREATIVE WORK</span></div></div>
+
+  <section id="about" class="wrap about">
+    <div class="aboutcopy">
+      <div class="kicker">A little about me</div>
+      <div class="heading"><h2>Learning how things work — then finding ways to make them better.</h2></div>
+      <p>My foundation is in information technology and software development. Through my studies, I was introduced to programming, databases, software engineering and the process of turning a problem into a working solution.</p>
+      <p>Alongside that technical foundation, working in retail and customer-facing environments has taught me the value of clear communication, consistency, understanding people and taking responsibility for the details.</p>
+      <p>I'm interested in where technology meets real-world needs — particularly how accessible AI tools and well-designed digital systems can help individuals and smaller businesses work smarter.</p>
+    </div>
+    <div class="principles">
+      <div class="principle"><span>01</span><strong>Stay curious. Keep learning.</strong></div>
+      <div class="principle"><span>02</span><strong>Build for real problems, not hype.</strong></div>
+      <div class="principle"><span>03</span><strong>Make technology useful to people.</strong></div>
+      <div class="principle"><span>04</span><strong>Bring ideas into practical action.</strong></div>
+    </div>
+  </section>
+
+  <section id="focus" style="background:#edf0ea">
+    <div class="wrap">
+      <div class="heading"><div class="kicker">Areas of focus</div><h2>Different interests. One common thread: creating value.</h2><p>My work and learning sit across a few connected areas. I'm building depth through practical projects, experimentation and continued development.</p></div>
+      <div class="focusgrid">
+        <article class="focus"><small>01 / TECHNOLOGY</small><h3>Software development</h3><p>Foundational experience with programming, databases and software development concepts. Interested in building reliable, useful digital products.</p></article>
+        <article class="focus"><small>02 / EMERGING TECHNOLOGY</small><h3>AI & automation</h3><p>Exploring AI agents and workflow automation, with an interest in applying these tools to everyday business operations and customer experiences.</p></article>
+        <article class="focus"><small>03 / ENTREPRENEURSHIP</small><h3>Digital business building</h3><p>Developing ideas around accessible digital services for local businesses — from websites and online visibility to practical technology solutions.</p></article>
+        <article class="focus"><small>04 / PEOPLE & OPERATIONS</small><h3>Customer experience</h3><p>Grounded in frontline environments where service, communication, product knowledge, teamwork and operational consistency matter.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="experience">
+    <div class="wrap">
+      <div class="heading"><div class="kicker">Professional experience</div><h2>Experience built close to the customer.</h2><p>My experience includes retail, merchandising and customer-facing operations. These roles have helped me understand how businesses operate on the ground.</p></div>
+      <div class="timeline">
+        <div class="item"><div class="date">2025</div><div><h3>Wellness Assistant · Clicks</h3><p>Customer-facing retail experience in a wellness environment, supporting customers with product information, service and day-to-day store operations.</p></div></div>
+        <div class="item"><div class="date">2024–2025</div><div><h3>Retail Assistant · Clicks</h3><p>Supported store operations and customer service in a fast-paced retail environment.</p></div></div>
+        <div class="item"><div class="date">Previous experience</div><div><h3>In-store Merchandiser · Pack n Stack</h3><p>Worked across retail store environments, supporting product presentation, merchandising standards and execution.</p></div></div>
+        <div class="item"><div class="date">Earlier experience</div><div><h3>Pharmacy Retail & Front-Shop Operations</h3><p>Developed experience in customer service, stock handling, product knowledge and supporting daily pharmacy operations.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="wrap">
+    <div class="heading"><div class="kicker">Education & foundations</div><h2>A technical foundation to keep building on.</h2></div>
+    <div class="education">
+      <div class="edu-card"><h3>Higher Certificate in IT (Software Development)</h3><p>Eduvos · Completed 2022 · NQF Level 5</p><div class="taglist"><span class="tag">C#</span><span class="tag">Java</span><span class="tag">SQL Server</span><span class="tag">Database design</span><span class="tag">Program logic</span><span class="tag">Software engineering</span><span class="tag">SDLC</span></div></div>
+      <div class="edu-card"><h3>Continued learning</h3><p>Developing knowledge across AI tools, automation, software workflows, entrepreneurship and the practical application of technology.</p><div class="taglist"><span class="tag">AI agents</span><span class="tag">Workflow design</span><span class="tag">Digital products</span><span class="tag">Business systems</span></div></div>
+    </div>
+  </section>
+
+  <section class="creative">
+    <div class="wrap creativeinner">
+      <div><div class="kicker">Beyond the professional</div><h2>Creativity is part of how I think.</h2><p>Music and creative expression are important parts of my life. As Cobi Stringz, I explore ideas through hip-hop and other sounds, developing concepts, writing and collaborating.</p><p>That creative practice keeps me open to experimentation, storytelling and different ways of approaching a challenge.</p></div>
+      <div class="creative-note">“Technology gives ideas structure. Creativity gives them direction.”</div>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap contact">
+    <div class="contactbox"><div><h2>Let's connect.</h2><p>Open to meaningful conversations, collaboration and opportunities to learn, contribute and build.</p></div><div class="links"><a class="btn" href="mailto:koketsosenne@outlook.com?subject=Professional%20enquiry">Send an email ↗</a><a class="quiet" href="tel:+27648978786">Call 064 897 8786</a></div></div>
+  </section>
+</main>
+<footer><div class="wrap foot"><strong>KOKETSO SENNE.</strong><span>Technology · Business · Creativity</span><span>© <span id="year">2026</span> Koketso Senne</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
